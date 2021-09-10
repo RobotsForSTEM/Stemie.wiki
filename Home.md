@@ -14,7 +14,7 @@ STEM areas (Science, Technology, Engineering and Math) are continuously growing,
 This project will develop an educational robotic kit aimed at children and adolescents from 10 to 13 years of age, designed to work as an interdisciplinary teaching tool that can be applied directly to a curriculum, promoting students' technical skills and allowing them develop new skills like Computational Thinking and Problem Solving, driven by the motivation created by a Robotics Competition.  
 <P>
 
-Stemie is the most visible part os this project.  
+Stemie is the most visible part of this project, so far.  
 <P>
 
 Hope you enjoy it.
