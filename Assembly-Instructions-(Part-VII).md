@@ -17,7 +17,7 @@ At this moment, you need to have your robot and the following parts:
 To know how to assemble the 3-channel infrared tracking module, please watch the following video.
 <P>
 
-[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/178.png)](https://youtu.be/gtWZOLYWbKA "")
+[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/178.png)](https://youtu.be/3WcR_xuQA0M "")
 <P>
 
 With the tracking module assembled, you now need to connect the remaining jumper cables.  
@@ -171,7 +171,7 @@ Bla BLA BLA
 Check the following video and compare it to your robot. Try to find any visible differences.
 <P>
 
-[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/203.png)](https://youtu.be/cuy_s1z94w4 "")
+[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/203.png)](https://youtu.be/ "")
 <P>
 
 |  [  Go back to part VI  ](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-VI))   |   |
