@@ -1,6 +1,6 @@
 # Welcome to Stemie's wiki!
 
-This is the main wiki page for the _Robots for STEM_ Erasmus + Project
+This is the main wiki page for the _Robots for STEM_ Erasmus + Project (2020-1-PT01-KA201-078680)
 
 ## Meet Stemie the Robot
 
