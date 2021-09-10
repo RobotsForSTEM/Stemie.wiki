@@ -1,7 +1,7 @@
 
 This is a detailed list of all the parts and electronic components present in Stemie.
 
-<div style="text-align:center"><img src="https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/001_1.jpg" width="800"></div>
+<div style="text-align:center"><img src="https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/001_1.jpg" width="800"></div>
 
 ## Electronic Components and parts
    1x Arduino Nano  
