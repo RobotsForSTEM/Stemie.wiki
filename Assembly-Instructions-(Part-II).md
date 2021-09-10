@@ -27,7 +27,7 @@ Don't forget to check that **the red tape is faced up**. This is very important.
 
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/051.jpg" width="750"></div>
 
-[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/052.png)](https://youtu.be/3hO--DKxt4E "")
+[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/052.png)](https://youtu.be/vbm3n2e2YeQ "")
 
 <P>
 
@@ -64,7 +64,7 @@ With the previous steps concluded, your Motor Controler should be tightened on t
 We can now fully tighten the screws...  
 <P>
 
-[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/059.png)](https://youtu.be/YdyS0YpKbyA "")
+[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/059.png)](https://youtu.be/u4Ekp2D1iJw "")
 <P>
 
 For the next steps you will need the following parts:  
@@ -145,7 +145,7 @@ Remove the red tape...
 Make sure that, when you place it, the mini-USB conector must be on the left side of the platform, just like in the following video.  
 <P>
 
-[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/073_1.png)](https://youtu.be/yYneZNE2Kqg "")
+[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/073_1.png)](https://youtu.be/nDEXfZtCw0E "")
 
 <P>
 
