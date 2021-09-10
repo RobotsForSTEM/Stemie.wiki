@@ -14,7 +14,7 @@ To do it, you will need the two assembled platforms plus:
 To learn how to join the two platforms, please watch the following video:  
 <P>
 
-[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/164.png)](https://youtu.be/rTBWhvVjUII "")
+[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/164.png)](https://youtu.be/F4zu_jF--Tw "")
 <P>
 
 With the two platforms joined, your robot should look like this...  
