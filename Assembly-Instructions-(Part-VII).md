@@ -161,6 +161,11 @@ Locate the cable...
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/202.jpg" width="750"></div>
 <P>
 
+### Connecting the Buzzer module
+
+Bla BLA BLA  
+
+<P>
 ## Well done!! You've successfully completed the assembly of your robot.
 
 Check the following video and compare it to your robot. Try to find any visible differences.
