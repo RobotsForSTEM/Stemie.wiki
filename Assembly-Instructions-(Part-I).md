@@ -108,7 +108,7 @@ Repeat the same procedure so that you get the 2 spacers attached to the platform
 Placing the Caster Ball is a very simple process. Just make sure you put the flat washers in the right place.  
 <P>
 
-[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/029.png)](https://youtu.be/1xWuOA_Wd0 "")
+[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/029.png)](https://youtu.be/NhH_aY1fF2I "")
 
 <P>
 Don't forget to repeat the process with the second 6mm screw...  
@@ -185,7 +185,7 @@ You will need:
 Check the following video to know how to assemble the robot wheels.  
 <P>
 
-[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/045.png)](https://youtu.be/YFp8A7uuoQ "")
+[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/045.png)](https://youtu.be/ACUrNwr2uH0 "")
 
 <P>
 
