@@ -2,7 +2,7 @@
 
 This is the main wiki page for the _Robots for STEM_ Erasmus + Project
 
-## Stemie Autonomous Car
+## Meet Stemie
 
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/stemie.jpg" width="640"></div>
 
