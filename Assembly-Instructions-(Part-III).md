@@ -11,7 +11,7 @@ Then, you need to place the 9v connector and switch into the platform.
 The procedure is explained in the following vídeo.
 <P>
 
-[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/081.png)](https://youtu.be/5t0PSzuMuLE "")
+[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/081.png)](https://youtu.be/ZMRCSwCf_R8 "")
 <P>
 
 ### YOU'VE REACHED A CHECKPOINT.  
@@ -27,7 +27,7 @@ To prepare the motor controller for wiring, you can begin by unscrewing all conn
 If you have any doubts on how to do it, check the following video.  
 <P>
 
-[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/083.png)](https://youtu.be/FspXaROwsYI "")
+[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/083.png)](https://youtu.be/SlwmnumoZ-c "")
 <P>
 
 Now grab the **RED wire** that is soldered to the switch and insert it through the rectangular hole in the platform.  
