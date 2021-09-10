@@ -165,7 +165,7 @@ Locate the cable...
 
 Bla BLA BLA  
 
-<P>
+<P>  
 ## Well done!! You've successfully completed the assembly of your robot.
 
 Check the following video and compare it to your robot. Try to find any visible differences.
