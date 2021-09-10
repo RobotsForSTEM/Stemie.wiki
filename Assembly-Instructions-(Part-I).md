@@ -201,4 +201,4 @@ Make sure the wires that come out of the motors pass through the holes in the pl
 
 
 
-| This was the first part...   |  [Go to part II...](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-II))  |
+| This was the first part...   |  [Go to part II...](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-II))  |
