@@ -46,6 +46,6 @@ This is a detailed list of all the parts and electronic components present in St
 
 ## Required parts
 
-   9v battery 1x
-   or
+   9v battery 1x  
+   or  
    18650 3.7v battery 2x 
