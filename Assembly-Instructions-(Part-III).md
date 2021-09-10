@@ -104,5 +104,5 @@ If you located and connected the jumper cables correctly, you should end up with
 
 
 
-|  [  Go back to part II  ](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-II))   |  [  Go to part IV  ](https://github.com/RobotsForSTEM/Stemie/Assembly-Instructions-(Part-IV))  |
+|  [  Go back to part II  ](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-II))   |  [  Go to part IV  ](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-IV))  |
 
