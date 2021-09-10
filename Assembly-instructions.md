@@ -1,10 +1,10 @@
-The main goal of this sections is to make you go easily from this...  
+The main goal of this sections is to make you go easily from this set of parts...  
   
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/001.jpg" width="500"></div>
+<div style="text-align:center"><img src="https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/001.jpg" width="500"></div>
 
-To this...  
+To having a fully functional Stemie robot...  
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/204.jpg" width="500"></div>
+<div style="text-align:center"><img src="https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/204.jpg" width="500"></div>
 
 To make this task easier, we divided the assembly instructions into 7 sections:  
 
