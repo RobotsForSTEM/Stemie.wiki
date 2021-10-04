@@ -166,9 +166,10 @@ Locate the cable...
 Bla BLA BLA  
 <P>
   
-## Well done!! You've successfully completed the assembly of your robot.
+## Well done!! You've almost completed the assembly of your robot.
 
 Check the following video and compare it to your robot. Try to find any visible differences.
+Only one small step left to finish it.
 <P>
 
 [![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/203.png)](https://youtu.be/ "")
