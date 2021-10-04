@@ -2,7 +2,7 @@
 2. [Standard Component List](https://github.com/RobotsForSTEM/Stemie/wiki/Standard-Component-List)  
 3. [Assembly instructions](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-instructions)  
    3.1 [Part I - Bottom Platform, Motors and Wheels](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-I))   
-   3.2 [Part II](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-II))  
+   3.2 [Part II - Top Platform, Motor Controler and Arduino](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-II))  
    3.3 [Part III](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-III))  
    3.4 [Part IV](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-IV))  
    3.5 [Part V](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-V))  
