@@ -6,5 +6,5 @@
    3.3 [Part III - Current wiring](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-III))  
    3.4 [Part IV - Motor controler and the RGB LED](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-IV))  
    3.5 [Part V - Sensors](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-V))  
-   3.5 [Part VI](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-VI))  
+   3.5 [Part VI - Joining platforms](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-VI))  
    3.5 [Part VII](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-VII))  
