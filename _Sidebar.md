@@ -3,7 +3,7 @@
 3. [Assembly instructions](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-instructions)  
    3.1 [Part I - Bottom Platform, Motors and Wheels](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-I))   
    3.2 [Part II - Top Platform, Motor Controler and Arduino](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-II))  
-   3.3 [Part III](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-III))  
+   3.3 [Part III - Current wiring the robot](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-III))  
    3.4 [Part IV](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-IV))  
    3.5 [Part V](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-V))  
    3.5 [Part VI](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-VI))  
