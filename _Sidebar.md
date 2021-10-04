@@ -7,4 +7,5 @@
    3.4 [Part IV - Motor controler and the RGB LED](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-IV))  
    3.5 [Part V - Sensors](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-V))  
    3.5 [Part VI - Joining platforms](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-VI))  
-   3.5 [Part VII](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-VII))  
+   3.5 [Part VII - Infrared tracking module](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-VII))  
+   3.5 [Part VIII - Sound module](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-VIII))  
