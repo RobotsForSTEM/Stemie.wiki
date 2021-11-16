@@ -73,7 +73,7 @@ The next step is to connect them to the Arduino and you should do it according t
 | ----------- | ----------- |
 | L | A4 |
 | C | A5 |
-| R | A6 |
+| R | D4 |
 <P>
 
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/189.jpg" width="750"></div>
