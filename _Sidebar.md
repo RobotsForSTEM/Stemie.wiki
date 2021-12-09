@@ -10,7 +10,7 @@
    3.7 [Infrared tracking module](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-VII))  
    3.8 [Sound module](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-VIII))  
 4. [Programming Stemie with mBlock](https://github.com/RobotsForSTEM/Stemie/wiki/Programming-Stemie-with-mBlock)  
-   4.1 [First Check-Up]()   
+   4.1 [First Check-Up](https://github.com/RobotsForSTEM/Stemie/wiki/First-Check-Up)   
    4.2 [Moving straight]()   
    4.3 [Rotation]()   
    4.4 [Spectral colors: Working with the RGB Led]()   
