@@ -15,5 +15,5 @@
    4.3 [Rotation](https://github.com/RobotsForSTEM/Stemie/wiki/Rotation)   
    4.4 [Spectral colors: Working with the RGB Led](https://github.com/RobotsForSTEM/Stemie/wiki/Spectral-colors:-Working-with-the-RGB-Led)   
    4.5 [Let's make some BUZZing](https://github.com/RobotsForSTEM/Stemie/wiki/Let's-make-some-BUZZing)   
-   4.6 [Object detection: Using ultrasonic sensor]()   
+   4.6 [Object detection: Using ultrasonic sensor](https://github.com/RobotsForSTEM/Stemie/wiki/Object-detection:-Using-ultrasonic-sensor)   
    4.7 [Follow that Line]()   
