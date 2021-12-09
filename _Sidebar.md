@@ -15,3 +15,5 @@
    4.3 [Rotation]()   
    4.4 [Spectral colors: Working with the RGB Led]()   
    4.5 [Let's make some BUZZing]()   
+   4.6 [Object detection: Using ultrasonic sensor]()   
+   4.7 [Follow that Line]()   
