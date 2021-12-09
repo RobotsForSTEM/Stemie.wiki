@@ -12,7 +12,7 @@
 4. [Programming Stemie with mBlock](https://github.com/RobotsForSTEM/Stemie/wiki/Programming-Stemie-with-mBlock)  
    4.1 [First Check-Up](https://github.com/RobotsForSTEM/Stemie/wiki/First-Check-Up)   
    4.2 [Moving straight](https://github.com/RobotsForSTEM/Stemie/wiki/Moving-straight)   
-   4.3 [Rotation]()   
+   4.3 [Rotation](https://github.com/RobotsForSTEM/Stemie/wiki/Rotation)   
    4.4 [Spectral colors: Working with the RGB Led]()   
    4.5 [Let's make some BUZZing]()   
    4.6 [Object detection: Using ultrasonic sensor]()   
