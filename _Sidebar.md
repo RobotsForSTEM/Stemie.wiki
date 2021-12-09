@@ -9,7 +9,7 @@
    3.6 [Joining platforms](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-VI))  
    3.7 [Infrared tracking module](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-VII))  
    3.8 [Sound module](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-VIII))  
-4. [Programming Stemie]()  
+4. [Programming Stemie with mBlock]()  
    4.1 [First Check-Up]()   
    4.2 [Moving straight]()   
    4.3 [Rotation]()   
