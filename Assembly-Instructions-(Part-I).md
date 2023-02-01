@@ -23,7 +23,7 @@ You will use the two larger screws and the screw nuts to attach the holder to th
 
 <br />
 
-[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/013.png)](https://youtu.be/EftUuIbFMSI "")
+[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/013.png)](https://youtu.be/OS-TIyHMO8s "")
 
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/014.jpg" width="750"></div>  
 
