@@ -96,7 +96,7 @@ Then, on the other side of the platform, place the Flat Washer...
 
 <br />
 
-[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/027.png)](https://youtu.be/yyXAf0bHeg "")
+[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/027.png)](https://youtu.be/f4f2XiVfIKY "")
 
 <P>
 Repeat the same procedure so that you get the 2 spacers attached to the platform.  
