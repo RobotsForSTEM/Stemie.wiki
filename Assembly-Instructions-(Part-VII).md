@@ -172,7 +172,7 @@ Check the following video and compare it to your robot. Try to find any visible 
 Only one small step left to finish it.
 <P>
 
-[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/203.png)](https://youtu.be/ "")
+[![](https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assembly/203.png)](https://youtu.be/JZq0CbcdknM "")
 <P>
 
 |  [  Go back to part VI  ](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-VI))   |   |
