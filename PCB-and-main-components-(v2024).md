@@ -31,4 +31,4 @@ To assemble all the components, the new v2024 of Stemie uses a PCB (Printed Circ
 
 
 
-| This was the second part...   |  [Go to part III...](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-II))  |
+| This was the second part...   |  [Go to part III-Joining Platforms](https://github.com/RobotsForSTEM/Stemie/wiki/Joining-platforms-(v2024))  |
