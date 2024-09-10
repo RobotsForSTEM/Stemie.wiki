@@ -11,6 +11,6 @@
    3.8 [Sound module](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-VIII))
 4. [Stemie v2024](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-instructions)  
    4.1 [Motors and Wheels](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-I))   
-   4.2 [PCB and main components](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-II))  
+   4.2 [PCB and main components](https://github.com/RobotsForSTEM/Stemie/wiki/PCB-and-main-components-(v2024))  
    4.3 [Joining platforms](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-VI))  
    4.4 [Infrared tracking module](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-VII))  
