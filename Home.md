@@ -2,9 +2,9 @@
 
 This is the main wiki page for the _Robots for STEM_ Erasmus + Project (2020-1-PT01-KA201-078680)
 
-## Meet Stemie the Robot
+## Meet Stemie the Robot and the new updated Stemie v2024
 
-<div style="text-align:center"><img src="https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/stemie.jpg" width="640"></div>
+<div style="text-align:center"><img src="https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/stemie.jpg" width="300"><img src="https://raw.githubusercontent.com/RobotsForSTEM/Stemie/main/wiki/images/assemblyv2024/v2024_40.jpg" width="300"></div>
 
 ## Introduction
 
