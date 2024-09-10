@@ -13,4 +13,4 @@
    4.1 [Motors and Wheels](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-I))   
    4.2 [PCB and main components](https://github.com/RobotsForSTEM/Stemie/wiki/PCB-and-main-components-(v2024))  
    4.3 [Joining platforms](https://github.com/RobotsForSTEM/Stemie/wiki/Joining-platforms-(v2024))  
-   4.4 [Infrared tracking module](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-VII))  
+   4.4 [Infrared tracking module](https://github.com/RobotsForSTEM/Stemie/wiki/Infrared-tracking-module-(v2024))  
