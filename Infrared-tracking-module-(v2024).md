@@ -19,4 +19,4 @@ To finish your robot, you need to add the last component and secure the structur
 <P>
 
 ## Congratulations!! You completed this project.
-##Now, go and ask your teacher to validade your assembly!
+## Now, go and ask your teacher to validade your assembly!
