@@ -201,4 +201,4 @@ Make sure the wires that come out of the motors pass through the holes in the pl
 
 
 
-| This was the first part...   |  [Go to part II...](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-II))  |
+| This was the first part...   |  [Go to part II...](https://github.com/RobotsForSTEM/Stemie/wiki/Assembly-Instructions-(Part-II))  or, if you have Stemie v2024, [Go to PCB (https://github.com/RobotsForSTEM/Stemie/wiki/PCB-and-main-components-(v2024))|
